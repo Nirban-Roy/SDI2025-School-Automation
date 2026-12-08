@@ -22,6 +22,11 @@ A smart-classroom dashboard concept for Gaudium School Automation.
 | 🔔 **Alerts** | Classrooms needing attention |
 | ⚡ **Energy view** | Solar and piezoelectric totals |
 
+## 📄 Reports
+
+- [Project report](Project_Report.docx) (Word)
+- [Appendix report](Appendix_Report.docx) (Word)
+
 ## 🔄 How it works
 
 ```mermaid
@@ -48,6 +53,8 @@ Then open `index.html` in a web browser.
 
 ```text
 SDI2025-School-Automation/
+├── Project_Report.docx
+├── Appendix_Report.docx
 ├── index.html
 ├── logo-left.png
 ├── logo-right.png
